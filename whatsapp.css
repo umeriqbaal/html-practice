@@ -1,0 +1,141 @@
+* {
+    font-family: 'Poppins', sans-serif;
+}
+body {
+    background-color: #2E2E31;
+}
+
+.top {
+    height: 100px;
+    width: 100%;
+    color: #27D366;
+    text-align: center;
+
+}
+
+.list {
+    display:inline-block;
+    width: 90%;
+    text-align: center;
+    background-color: #4A4A4D;
+    margin-left: 5%;
+    border-radius: 20px;
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 20px 25px -5px, rgba(0, 0, 0, 0.04) 0px 10px 10px -5px;
+    margin-bottom: 5%;
+}
+
+.list > ul > li {
+    display: inline-block;
+    color: white;
+    padding-right:130px;
+    font-weight: bold;
+
+}
+
+.list:hover {
+    background-color: #525254;
+
+}
+
+
+
+.info-h1 {
+    color: #27D366;
+    text-align: center;
+    font-size: 32px;
+
+}
+
+p {
+color: #fff;
+text-align: center;
+padding: 0px 2rem;
+font-size: 1.1rem;
+line-height: 1.7;
+}
+
+.list-2 {
+    margin-left: 15%;
+    margin-top: 3%;
+    color: #fff;
+    margin-bottom: 5%;
+
+}
+
+.list-2 > ul > li {
+
+    margin-top: 1rem;
+    font-size: 1rem;
+}
+
+.download-h1 {
+    color: #27D366;
+    text-align: center;
+    font-size: 32px;
+
+}
+
+.download-li {
+    margin-top: 1rem;
+    font-size: 1rem;
+    margin-left: 41%;
+    letter-spacing: 1px;
+    margin-bottom: 1%;
+    line-height: 1.7;
+
+    color: #fff;
+    margin-bottom: 5%;
+
+}
+
+.ordered-list {
+    margin-left: 15%;
+    margin-top: 3%;
+    color: #fff;
+    margin-bottom: 6%;
+
+}
+
+.ordered-list > ol > li {
+
+   margin-top: 1rem;
+    font-size: 1rem;
+
+}
+
+li {
+        font-weight: 300;
+}
+p {
+        font-weight: 300;
+}
+
+.footer-h2 {
+    color: #fdfdfd;
+    text-align: center;
+
+}
+
+.list1 {
+    display:inline-block;
+    width: 90%;
+    text-align: center;
+    background-color: #4A4A4D;
+    margin-left: 5%;
+    border-radius: 15px;
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 20px 25px -5px, rgba(0, 0, 0, 0.04) 0px 10px 10px -5px;
+    margin-bottom: 5%;
+}
+
+.list1 > ul > li {
+    display: inline-block;
+    color: white;
+    padding-right:420px;
+    font-weight: bold;
+
+}
+
+.last-h1 {
+    text-align: center;
+    color: #27D366;
+}
